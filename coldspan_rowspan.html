@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Exercícios de Tabelas HTML</title>
+  <style>
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      margin: 20px;
+      line-height: 1.5;
+      background-color: #fafafa;
+      color: #000;
+    }
+
+    h1, h2, h3 {
+      color: #1f4e79;
+      text-align: center;
+    }
+
+    table {
+      margin: 0 auto 30px auto;
+      border-collapse: collapse;
+      background-color: #ffffff;
+      border: 1px solid #333;
+    }
+
+    th, td {
+      border: 1px solid #555;
+      padding: 6px 10px;
+      text-align: center;
+      vertical-align: middle;
+    }
+
+    /* Cores Baseadas nos Prints */
+    .bg-amarelo { background-color: #FFFF00; font-weight: bold; }
+    .bg-azul { background-color: #6FA8DC; font-weight: bold; }
+    .bg-cinza { background-color: #E7E6E6; }
+    .bg-verde-escuro { background-color: #00B050; font-weight: bold; }
+    .bg-verde-claro { background-color: #93C47D; font-weight: bold; }
+    .bg-verde-limao { background-color: #C6E0B4; font-weight: bold; }
+    .bg-teal { background-color: #205867; color: #fff; font-weight: bold; }
+    .bg-vermelho { background-color: #C00000; color: #fff; font-weight: bold; }
+    .bg-laranja { background-color: #ED7D31; font-weight: bold; }
+    .bg-laranja-claro { background-color: #F4B183; }
+    .bg-amarelo-claro { background-color: #FFF2CC; font-weight: bold; }
+    
+    .text-left { text-align: left; }
+    .text-center { text-align: center; }
+    .bold { font-weight: bold; }
+
+    /* ==========================================
+       ESTILOS ESPECÍFICOS DO EXERCÍCIO 7 (Ficha Técnica)
+       ========================================== */
+    .tabela-ficha {
+      width: 800px;
+      max-width: 100%;
+      border: 2px solid #333;
+    }
+    .tabela-ficha td {
+      padding: 10px;
+    }
+    .ficha-header {
+      background-color: #000;
+      color: #fff;
+      font-family: "Times New Roman", Times, serif;
+      font-size: 1.4em;
+      letter-spacing: 2px;
+      padding: 10px !important;
+      border-bottom: 2px solid #333;
+    }
+    .ficha-img-cell {
+      background-color: #eaf1f8;
+      padding: 0 !important;
+      width: 35%;
+    }
+    .ficha-img-cell img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+    .ficha-texto-cell {
+      background-color: #f2f2f2;
+      text-align: justify;
+      font-size: 0.9em;
+      line-height: 1.4;
+      color: #333;
+      vertical-align: top;
+      width: 35%;
+      padding: 15px !important;
+    }
+    .ficha-label {
+      background-color: #dce6f1;
+      font-weight: bold;
+      width: 35%;
+    }
+    .ficha-valor {
+      background-color: #ffffff;
+      width: 30%;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Exercícios com Tabelas HTML</h1>
+
+  <!-- EXERCÍCIO 1 -->
+  <h2>Exercício 1</h2>
+  <table>
+    <tr>
+      <td colspan="2" class="bg-amarelo text-center" style="padding: 8px 40px;">Vendas março 2010</td>
+    </tr>
+    <tr>
+      <td class="bg-azul">Carro</td>
+      <td class="bg-azul">Unidades</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Gol</td>
+      <td class="bg-cinza">250.000</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Uno</td>
+      <td class="bg-cinza">123.000</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <td colspan="2" class="bg-amarelo text-center" style="padding: 8px 40px;">Vendas fev. 2010</td>
+    </tr>
+    <tr>
+      <td class="bg-azul">Carro</td>
+      <td class="bg-azul">Unidades</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Gol</td>
+      <td class="bg-cinza">250.000</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Uno</td>
+      <td class="bg-cinza">123.000</td>
+    </tr>
+  </table>
+
+  <!-- EXERCÍCIO 2 -->
+  <h2>Exercício 2 (Vendas de Carros)</h2>
+  <table>
+    <tr>
+      <td colspan="3" class="bg-verde-claro text-center" style="padding: 8px 40px;">Vendas de Carros</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="bg-verde-limao">Março</td>
+      <td class="bg-verde-limao">2010</td>
+    </tr>
+    <tr>
+      <td class="bg-azul">Carro</td>
+      <td class="bg-azul">Unidades</td>
+      <td class="bg-azul">Montadora</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Gol</td>
+      <td class="bg-cinza">250.000</td>
+      <td class="bg-cinza">VW</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Celta</td>
+      <td class="bg-cinza">190.000</td>
+      <td class="bg-cinza">GM</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Uno</td>
+      <td class="bg-cinza">123.000</td>
+      <td class="bg-cinza">Fiat</td>
+    </tr>
+    <tr>
+      <td colspan="2" class="bg-verde-limao">Fevereiro</td>
+      <td class="bg-verde-limao">2010</td>
+    </tr>
+    <tr>
+      <td class="bg-azul">Carro</td>
+      <td class="bg-azul">Unidades</td>
+      <td class="bg-azul">Montadora</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Gol</td>
+      <td class="bg-cinza">230.000</td>
+      <td class="bg-cinza">VW</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Celta</td>
+      <td class="bg-cinza">189.000</td>
+      <td class="bg-cinza">GM</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">Uno</td>
+      <td class="bg-cinza">114.000</td>
+      <td class="bg-cinza">Fiat</td>
+    </tr>
+  </table>
+
+  <!-- EXERCÍCIO 3 -->
+  <h2>Exercício 3</h2>
+  <h3>Campeonato Brasileiro</h3>
+  <table>
+    <tr>
+      <td class="bg-cinza"></td>
+      <td class="bg-azul">Time</td>
+      <td class="bg-azul">Pontos</td>
+    </tr>
+    <tr>
+      <td rowspan="3" class="bg-verde-limao bold">Serie A</td>
+      <td class="bg-cinza text-left">Internacional</td>
+      <td class="bg-cinza">50</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza text-left">Juventude</td>
+      <td class="bg-cinza">40</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza text-left">Flamengo</td>
+      <td class="bg-cinza">30</td>
+    </tr>
+  </table>
+
+  <!-- EXERCÍCIO 4 -->
+  <h2>Exercício 4</h2>
+  <h3>Campeonato Brasileiro</h3>
+  <table>
+    <tr>
+      <td class="bg-cinza"></td>
+      <td class="bg-azul">Time</td>
+      <td class="bg-azul">Pontos</td>
+    </tr>
+    <tr>
+      <td rowspan="3" class="bg-verde-limao bold">Serie A</td>
+      <td class="bg-cinza text-left">Internacional</td>
+      <td class="bg-cinza">50</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza text-left">Juventude</td>
+      <td class="bg-cinza">40</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza text-left">Flamengo</td>
+      <td class="bg-cinza">30</td>
+    </tr>
+  </table>
+
+  <table>
+    <tr>
+      <td class="bg-cinza"></td>
+      <td class="bg-azul">Time</td>
+      <td class="bg-azul">Pontos</td>
+    </tr>
+    <tr>
+      <td rowspan="3" class="bg-verde-limao bold">Serie B</td>
+      <td class="bg-cinza text-left">Grêmio</td>
+      <td class="bg-cinza">50</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza text-left">Corinthians</td>
+      <td class="bg-cinza">40</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza text-left">Flamengo</td>
+      <td class="bg-cinza">30</td>
+    </tr>
+  </table>
+
+  <!-- EXERCÍCIO 5 -->
+  <h2>Exercício 5</h2>
+  <table>
+    <tr>
+      <td colspan="4" class="bg-verde-limao bold" style="padding: 8px 40px;">Vendas Trimestrais</td>
+    </tr>
+    <tr>
+      <td rowspan="3" class="bg-cinza bold">2010</td>
+      <td class="bg-cinza">144.000</td>
+      <td rowspan="3" class="bg-cinza bold">2009</td>
+      <td class="bg-cinza">188.000</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">139.580</td>
+      <td class="bg-cinza">179.580</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza">254.900</td>
+      <td class="bg-cinza">298.500</td>
+    </tr>
+  </table>
+
+  <!-- EXERCÍCIO 7 (Ficha Técnica com Polo GTI) -->
+  <h2>Exercício 7</h2>
+  <table class="tabela-ficha">
+    <tr>
+      <td colspan="3" class="ficha-header">Ficha técnica</td>
+    </tr>
+    <tr>
+      <td class="ficha-img-cell">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/7/7b/2005-2010_Volkswagen_Polo_%289N3%29_GTI_3-door_hatchback_%282011-10-25%29.jpg" alt="Volkswagen Polo GTI vermelho 3 portas">
+      </td>
+      <td class="ficha-label">Nome</td>
+      <td class="ficha-valor">Polo GTI</td>
+    </tr>
+    <tr>
+      <td rowspan="5" class="ficha-texto-cell">
+        O novo hatch da VW deve chegar à Europa em 2009 e sua versão esportiva vem um ano depois. O modelo deve utilizar a plataforma PQ25. A versão atual (foto) utiliza a PQ 24, que também equipa nossos Gol e Fox. A nova plataforma já é utilizada no espanhol Seat Ibiza. Também graças à PQ25 os brasileiros receberam o conjunto de suspensão dianteira do novo Gol. O motor que equipará o novo Polo GTI deve ser um 1.4 turbo TSI (com injeção direta de combustível) a gasolina e que produz 180 cv de potência. E não é só este número que impressiona: a expectativa é de que o propulsor deve entregar um consumo de cerca de 14,2 km/l.
+      </td>
+      <td class="ficha-label">Valor:</td>
+      <td class="ficha-valor">99 800 reais</td>
+    </tr>
+    <tr>
+      <td class="ficha-label">Garantia</td>
+      <td class="ficha-valor">1 ano sem limite de km</td>
+    </tr>
+    <tr>
+      <td class="ficha-label">Consumo Cidade</td>
+      <td class="ficha-valor">9,7</td>
+    </tr>
+    <tr>
+      <td class="ficha-label">Consumo estrada (km/l)</td>
+      <td class="ficha-valor">13,1</td>
+    </tr>
+    <tr>
+      <td class="ficha-label">Tanque de combustível/autonomia</td>
+      <td class="ficha-valor">45 / 589,5</td>
+    </tr>
+  </table>
+
+  <!-- TABELA DE SERVIÇOS MECÂNICOS -->
+  <h2>Tabela de Serviços Mecânicos</h2>
+  <table>
+    <tr>
+      <td colspan="5" class="bg-verde-escuro" style="padding: 8px 40px;">Tabela de Serviços Mecânicos</td>
+    </tr>
+    <tr>
+      <td class="bg-cinza"></td>
+      <td class="bg-cinza bold">Veículos</td>
+      <td class="bg-cinza bold">Serviço</td>
+      <td class="bg-cinza bold">Tempo Previsto</td>
+      <td class="bg-cinza bold">Valor</td>
+    </tr>
+    <tr>
+      <td rowspan="4" class="bg-teal">Nacionais</td>
+      <td>Caminhonete S10</td>
+      <td>Suspensão</td>
+      <td>3 horas e 25 minutos</td>
+      <td>350,00</td>
+    </tr>
+    <tr>
+      <td>Caminhonete Ranger</td>
+      <td>Freio</td>
+      <td>3 horas e 45 minutos</td>
+      <td>200,00</td>
+    </tr>
+    <tr>
+      <td>Caminhonete Hilux</td>
+      <td>Troca de Bateria</td>
+      <td>30 minutos</td>
+      <td>25,00</td>
+    </tr>
+    <tr>
+      <td>Caminhonete D10</td>
+      <td>Alinhamento</td>
+      <td>1 hora e 40 minutos</td>
+      <td>220,00</td>
+    </tr>
+  </table>
+
+  <!-- VIVER SERRA -->
+  <h2>Venha Morar em Nossos Belos Residenciais - Viver Serra</h2>
+  <table>
+    <tr>
+      <td colspan="7" class="bg-vermelho" style="padding: 6px 10px;">Venha Morar em Nossos Belos Residenciais - Viver Serra</td>
+    </tr>
+    <tr>
+      <td class="bg-amarelo" style="width: 100px;">Apartamentos</td>
+      <td class="bg-laranja" style="width: 100px;">Localização</td>
+      <td class="bg-laranja-claro">Laranjeiras - 4 min.</td>
+      <td class="bg-laranja-claro">Manguinhos- 2 min.</td>
+      <td colspan="3" class="bg-laranja-claro">Vitoria- 8 min.</td>
+    </tr>
+    <tr>
+      <td class="bg-laranja-claro">2 Quartos</td>
+      <td class="bg-laranja-claro">3 Quartos</td>
+      <td class="bg-laranja-claro">4 Quartos</td>
+      <td colspan="4" class="bg-laranja bold">Corretor On-Line</td>
+    </tr>
+    <tr>
+      <td class="bg-amarelo-claro">1 Suite</td>
+      <td class="bg-amarelo-claro">2 Suite</td>
+      <td class="bg-amarelo-claro">3 Suites</td>
+      <td class="bg-laranja">3333-2333</td>
+      <td class="bg-laranja">9999-9969</td>
+      <td class="bg-laranja">8888-8868</td>
+      <td class="bg-laranja">8111-1169</td>
+    </tr>
+    <tr>
+      <td class="bg-amarelo">Lazer</td>
+      <td colspan="2" class="bg-amarelo-claro">Piscina, Salão de Festas, Quadra Poliesportivas</td>
+      <td colspan="3" class="bg-laranja bold">Pronto Para Morar</td>
+      <td class="bg-laranja bold">LANÇAMENTO</td>
+    </tr>
+  </table>
+
+</body>
+</html>
